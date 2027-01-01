@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.edu12314.yanfa3",
+      "sha256_cert_fingerprints": [
+        "A1:59:0E:E0:FC:E2:FA:C0:A1:7F:6D:0F:A3:11:D7:11:47:EB:27:33:6E:26:21:C4:B4:65:77:A7:A3:AB:69:3E"
+      ]
+    }
+  }
+]
